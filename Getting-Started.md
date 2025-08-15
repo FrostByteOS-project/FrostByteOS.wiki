@@ -48,3 +48,16 @@ Run
 ```bash
 sudo apt install qemu-utils qemu-system-x86 qemu-system-gui
 ```
+
+## Building
+Just run
+```bash
+git clone https://github.com/FrostByte-OS/FrostByteOS.git
+cd FrostByteOS
+make
+```
+and then you'll have `frostbyteos.iso`
+if you want a shorthand to run it
+```bash
+make run
+```
