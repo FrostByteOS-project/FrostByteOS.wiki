@@ -10,12 +10,12 @@ This is easier.
 # Option 2: Building
 
 ## Dependencies
-- i386-elf-gcc
+- i686-elf-gcc
 - nasm
 - qemu-system-i386 (optional, but if you want make run to work)
 
 ### installing dependencies
-#### i386-elf-gcc
+#### i686-elf-gcc
 ```bash
 mkdir -p "$HOME/opt/i686-elf-tools"
 cd "$HOME/opt/i686-ekf-tools"
@@ -27,15 +27,6 @@ source ~/.bashrc
 make sure it's installed
 ```bash
 i686-elf-gcc --version
-```
-then run
-```bash
-sudo ln -s "$HOME/opt/i686-elf-tools/bin/i686-elf-gcc" /usr/local/bin/i386-elf-gcc
-sudo ln -s "$HOME/opt/i686-elf-tools/bin/i686-elf-ld" /usr/local/bin/i386-elf-ld
-```
-make sure it's installed
-```bash
-i386-elf-gcc --version
 ```
 
 #### NASM
